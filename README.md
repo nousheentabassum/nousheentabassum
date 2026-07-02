@@ -7,8 +7,6 @@
 - 🌱 Currently learning Data Structures & Algorithms, System Design, and Core CS Subjects
 - 🚀 Passionate about building scalable web applications and AI-powered solutions
 
----
-
 ## Tech Stack
 
 ### Languages
