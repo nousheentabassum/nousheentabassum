@@ -87,3 +87,10 @@
 
 - LinkedIn: https://www.linkedin.com/in/nousheen-tabassum-5a9a52282/
 - GitHub: https://github.com/nousheentabassum
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nousheentabassum&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nousheentabassum&layout=compact)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=nousheentabassum)
